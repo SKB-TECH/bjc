@@ -11,10 +11,10 @@ import './globals.css';
 type Locale = (typeof routing.locales)[number];
 
 export const metadata: Metadata = {
-    title: { default: 'BJ-CONSULTING | Forage & énergie solaire en RDC', template: '%s | BJ-CONSULTING' },
-    description: "Forage d’eau, études hydrogéologiques, pompage solaire et installations photovoltaïques en RDC et en Afrique centrale.",
-    keywords: ['forage RDC','forage Kinshasa','énergie solaire RDC','pompe solaire','irrigation solaire'],
-    openGraph: { title: 'BJ-CONSULTING — Eau & Énergie', description: "Solutions de forage et d’énergie solaire en RDC.", images: ['/industry/hero-water-solar.jpg'] },
+    title: { default: 'E.M.S.CO. SARL | Construction, forage, eau & énergie en RDC', template: '%s | E.M.S.CO. SARL' },
+    description: "Entreprise congolaise de construction spécialisée dans le forage, le génie civil, l’adduction et le captage d’eau, ainsi que l’électricité industrielle et solaire.",
+    keywords: ['forage RDC','génie civil RDC','adduction eau Congo','captage source','électricité industrielle RDC','énergie solaire RDC'],
+    openGraph: { title: 'E.M.S.CO. SARL — Electro Meca System Congo', description: "20 ans d’expérience en construction, forage, eau et énergie en RDC.", images: ['/industry/hero-water-solar.jpg'] },
 };
 
 export default async function LocaleLayout({
